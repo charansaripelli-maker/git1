@@ -1,2 +1,2 @@
-array=[2,3,4,5,6]
+array=[2,3]
 const doubledArray = array.map(k => k * 2);
